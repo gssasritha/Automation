@@ -1,0 +1,11 @@
+com\qen\task\utils\WaitUtils.class
+com\qen\task\pages\CartPage.class
+com\qen\task\utils\ExcelReader.class
+com\qen\task\reports\ExtentManager.class
+com\qen\task\listeners\TestListeners.class
+com\qen\task\pages\ProductsPage.class
+com\qen\task\pages\LoginPage.class
+com\qen\task\utils\ConfigReader.class
+com\qen\task\App.class
+com\qen\task\base\BaseTest.class
+com\qen\task\utils\ScreenshotUtils.class

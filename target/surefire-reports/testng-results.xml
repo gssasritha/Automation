@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[<br><b>Screenshot:</b><br>]]>
+    </line>
+    <line>
+      <![CDATA[<img src='file:///C:\AutomationPractise\AutomationPractise\task/screenshots/ValidLogin_20260521_102258.png' height='300' width='500'/><br>]]>
+    </line>
+    <line>
+      <![CDATA[<br><b>Screenshot:</b><br>]]>
+    </line>
+    <line>
+      <![CDATA[<img src='file:///C:\AutomationPractise\AutomationPractise\task/screenshots/NegativeLogin_20260521_102304.png' height='300' width='500'/><br>]]>
+    </line>
+    <line>
+      <![CDATA[<br><b>Screenshot:</b><br>]]>
+    </line>
+    <line>
+      <![CDATA[<img src='file:///C:\AutomationPractise\AutomationPractise\task/screenshots/NegativeLogin_20260521_102307.png' height='300' width='500'/><br>]]>
+    </line>
+    <line>
+      <![CDATA[<br><b>Screenshot:</b><br>]]>
+    </line>
+    <line>
+      <![CDATA[<img src='file:///C:\AutomationPractise\AutomationPractise\task/screenshots/ProductAdded_20260521_102311.png' height='300' width='500'/><br>]]>
+    </line>
+    <line>
+      <![CDATA[<br><b>Screenshot:</b><br>]]>
+    </line>
+    <line>
+      <![CDATA[<img src='file:///C:\AutomationPractise\AutomationPractise\task/screenshots/MultipleProductsAdded_20260521_102315.png' height='300' width='500'/><br>]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-05-21T10:22:54 IST" name="AutomationSuite" finished-at="2026-05-21T10:23:16 IST" duration-ms="21242">
+    <groups>
+    </groups>
+    <test started-at="2026-05-21T10:22:54 IST" name="AutomationTests" finished-at="2026-05-21T10:23:16 IST" duration-ms="21242">
+      <class name="com.qen.task.tests.CartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qen.task.tests.CartTest@7a6d7e92]" started-at="2026-05-21T10:23:12 IST" name="setup" finished-at="2026-05-21T10:23:13 IST" duration-ms="1841" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addMultipleProductsTest()[pri:0, instance:com.qen.task.tests.CartTest@7a6d7e92]" started-at="2026-05-21T10:23:13 IST" name="addMultipleProductsTest" finished-at="2026-05-21T10:23:15 IST" duration-ms="1900" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[<br><b>Screenshot:</b><br>]]>
+            </line>
+            <line>
+              <![CDATA[<img src='file:///C:\AutomationPractise\AutomationPractise\task/screenshots/MultipleProductsAdded_20260521_102315.png' height='300' width='500'/><br>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addMultipleProductsTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qen.task.tests.CartTest@7a6d7e92]" started-at="2026-05-21T10:23:15 IST" name="tearDown" finished-at="2026-05-21T10:23:16 IST" duration-ms="266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qen.task.tests.CartTest -->
+      <class name="com.qen.task.tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qen.task.tests.LoginTest@eadd4fb]" started-at="2026-05-21T10:22:55 IST" name="setup" finished-at="2026-05-21T10:22:58 IST" duration-ms="3291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validLoginTest()[pri:0, instance:com.qen.task.tests.LoginTest@eadd4fb]" started-at="2026-05-21T10:22:58 IST" name="validLoginTest" finished-at="2026-05-21T10:22:59 IST" duration-ms="707" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[<br><b>Screenshot:</b><br>]]>
+            </line>
+            <line>
+              <![CDATA[<img src='file:///C:\AutomationPractise\AutomationPractise\task/screenshots/ValidLogin_20260521_102258.png' height='300' width='500'/><br>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qen.task.tests.LoginTest@eadd4fb]" started-at="2026-05-21T10:22:59 IST" name="tearDown" finished-at="2026-05-21T10:22:59 IST" duration-ms="252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qen.task.tests.LoginTest -->
+      <class name="com.qen.task.tests.ProductTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qen.task.tests.ProductTest@1a4927d6]" started-at="2026-05-21T10:23:08 IST" name="setup" finished-at="2026-05-21T10:23:10 IST" duration-ms="2720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addProductToCartTest()[pri:0, instance:com.qen.task.tests.ProductTest@1a4927d6]" started-at="2026-05-21T10:23:10 IST" name="addProductToCartTest" finished-at="2026-05-21T10:23:11 IST" duration-ms="729" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[<br><b>Screenshot:</b><br>]]>
+            </line>
+            <line>
+              <![CDATA[<img src='file:///C:\AutomationPractise\AutomationPractise\task/screenshots/ProductAdded_20260521_102311.png' height='300' width='500'/><br>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addProductToCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qen.task.tests.ProductTest@1a4927d6]" started-at="2026-05-21T10:23:11 IST" name="tearDown" finished-at="2026-05-21T10:23:12 IST" duration-ms="246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qen.task.tests.ProductTest -->
+      <class name="com.qen.task.tests.NegativeLoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qen.task.tests.NegativeLoginTest@491b9b8]" started-at="2026-05-21T10:23:00 IST" name="setup" finished-at="2026-05-21T10:23:03 IST" duration-ms="2807" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidLoginTest(java.lang.String,java.lang.String)[pri:0, instance:com.qen.task.tests.NegativeLoginTest@491b9b8]" started-at="2026-05-21T10:23:03 IST" name="invalidLoginTest" data-provider="invalidUsers" finished-at="2026-05-21T10:23:04 IST" duration-ms="445" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Priya]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Priya123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[<br><b>Screenshot:</b><br>]]>
+            </line>
+            <line>
+              <![CDATA[<img src='file:///C:\AutomationPractise\AutomationPractise\task/screenshots/NegativeLogin_20260521_102304.png' height='300' width='500'/><br>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qen.task.tests.NegativeLoginTest@491b9b8]" started-at="2026-05-21T10:23:04 IST" name="tearDown" finished-at="2026-05-21T10:23:04 IST" duration-ms="222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qen.task.tests.NegativeLoginTest@491b9b8]" started-at="2026-05-21T10:23:04 IST" name="setup" finished-at="2026-05-21T10:23:07 IST" duration-ms="2903" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidLoginTest(java.lang.String,java.lang.String)[pri:0, instance:com.qen.task.tests.NegativeLoginTest@491b9b8]" started-at="2026-05-21T10:23:07 IST" name="invalidLoginTest" data-provider="invalidUsers" finished-at="2026-05-21T10:23:07 IST" duration-ms="467" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Diya]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Diya123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[<br><b>Screenshot:</b><br>]]>
+            </line>
+            <line>
+              <![CDATA[<img src='file:///C:\AutomationPractise\AutomationPractise\task/screenshots/NegativeLogin_20260521_102307.png' height='300' width='500'/><br>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qen.task.tests.NegativeLoginTest@491b9b8]" started-at="2026-05-21T10:23:07 IST" name="tearDown" finished-at="2026-05-21T10:23:08 IST" duration-ms="206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qen.task.tests.NegativeLoginTest -->
+    </test> <!-- AutomationTests -->
+  </suite> <!-- AutomationSuite -->
+</testng-results>

@@ -1,0 +1,4 @@
+com\qen\task\tests\LoginTest.class
+com\qen\task\tests\CartTest.class
+com\qen\task\tests\NegativeLoginTest.class
+com\qen\task\tests\ProductTest.class
